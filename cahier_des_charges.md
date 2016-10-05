@@ -30,3 +30,9 @@ Développer une application web permettant la gestion d’agendas partagés.
 * Langage PHP avec Laravel
 * Mysql
 * Framewok CSS : Materialize
+
+---
+
+> Vous avez jetez un œil à [CalDAV](https://tools.ietf.org/html/rfc4791)?
+>
+> _Yoan_
