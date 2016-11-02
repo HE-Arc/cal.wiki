@@ -1,6 +1,6 @@
 # Maquettes
 
-placeholder
+![](https://cloud.githubusercontent.com/assets/9153038/19929245/c6d80e30-a102-11e6-945d-d13abf7b4b89.png)
 
 ##_Fig1: This image shows the login page for any user who would like to enter the website._
 
