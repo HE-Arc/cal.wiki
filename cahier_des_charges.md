@@ -16,20 +16,20 @@ Développer une application web permettant la gestion d’agendas partagés.
 
 ## Fonctionnalités :
 ### Utilisateur
-* Login
-* Créer un agenda
-* Supprimer un agenda dont il est le créateur
-* Ajouter des utilisateurs avec certains droits (ajout/édition/suppression de taches, ajout/suppression de membre)
-* Rejoindre/quitter un calendrier
-* Ajout/édition/suppression de taches selon les droits sur le calendrier
-* Ajout/suppression de membres selon les droits sur le calendrier
+* Login ✔
+* Créer un agenda ✔
+* Supprimer un agenda dont il est le créateur ✔
+* Ajouter des utilisateurs avec certains droits (ajout/édition/suppression de taches, ajout/suppression de membre) ✔
+* Rejoindre/quitter un calendrier ✔
+* Ajout/édition/suppression de taches selon les droits sur le calendrier ✔
+* Ajout/suppression de membres selon les droits sur le calendrier ✔
 
 ### Application
 * Affichage des taches des agendas de l'utilisateur
 
 ## Techniques :
-* Langage PHP avec Laravel
-* Mysql
+* Langage PHP avec Laravel ✔
+* Mysql ✔
 * Framewok CSS : Materialize
 
 ---
